@@ -6,7 +6,7 @@ FROM node:26-trixie-slim AS codexapp-builder
 
 ARG CODEX_MOBILE_REPO=https://github.com/selim13/codex-mobile.git
 ARG CODEX_MOBILE_REF=ru/translate
-ARG CODEX_MOBILE_COMMIT=57df39593056b5ae02158861e90f3d42b86931d4
+ARG CODEX_MOBILE_COMMIT=ba75cbf2a113d1f61b695f3a01b02f56a6a8e00e
 ARG CODEXUI_DEFAULT_UI_LANGUAGE=ru
 
 ENV CI=true \
